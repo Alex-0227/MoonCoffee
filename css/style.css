@@ -1,5 +1,115 @@
-html, body {
-    background-color: #854200;
-    min-height: 100%;
-    margin: 0;
+/* Retirar todas as margens de todos os elementos html */
+
+/* Carregar as fontes */
+@font-face{
+    font-family: "determination";
+    src: url("../fonts/determination.ttf");
+    font-weight: normal; /* Se vai ficar em negrito*/
+    font-size: normal;
+    font-display: swap;
+}
+@font-face{
+    font-family: "calvous_demo";
+    src: url("../fonts/calvous_demo.otf");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face{
+    font-family: "romance_delighter";
+    src: url("../fonts/romance_delighter.ttf");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+*{
+    margin:0;/*Remover todas as margens externas*/
+    padding:0;//*Remover todas as margens internas*/
+    box-sizing: border-box;
+}
+
+header{
+    /* background-color: #f7c272; */
+    /* Definindo a altura do header em 70% da tela que abre a página.
+    Neste caso a tela do navegador desktop.
+    vh (Viewport|height) 
+    */
+    height: 80vh;
+    text-align: center;
+}
+
+
+
+
+header video{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 110vw;
+    height: 100vh;
+    /* Vamos movimentar o video para trás dos obejtos (que são links e imagens)
+    ultilizaremos o comando z-index que faz o empilhamento dos objetos html. */
+    z-index: -100;
+}
+
+h1{
+    /* Display(exibição) e None(nenhum | nada) */
+    display: none;
+}
+header img{
+    margin:40px;
+    width: 850px;
+    height: 550px;
+    text
+}
+
+nav ul{
+    list-style: none;
+    /* Deixar o conteúdo flexiviel */
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    margin-left: 22px;
+    margin-right: 22px;
+}
+nav ul li a{
+    font-size: 12pt;/*Pontos (unidades de medida igual ao word)*/
+    font-family: "determination";
+    text-decoration: none;
+    color: white;
+    transition: ease 1s /*efeito de transição de 1 segundo*/
+
+}
+
+/* Vamos aplicar um efeito de passagem de ponteiro de mouse sobre 
+o link.  */
+nav ul li a:hover{
+    color: rgb(94, 42, 0);
+}
+#slogan{
+    margin-top: 70px;
+}
+#slogan p{
+    font-family: "calvous_demo";
+    font-size: 15pt;
+    color: white;
+    text-align: left;
+    padding-left: 600px;
+}
+#slogan h2{
+    font-family: "romance_delighter";
+    font-size: 45pt;
+    color: rgba(255, 255, 255);
+    /* text-transform: uppercase; Colocar em letras maiusculas */
+    text-align: left;
+    padding-left: 600px;
+}
+
+main{
+    background-color: #eea230;
+}
+footer{
+    background-color: #744500;
 }
