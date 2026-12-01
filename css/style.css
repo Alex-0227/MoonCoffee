@@ -1,5 +1,7 @@
 /* Retirar todas as margens de todos os elementos html */
-
+html{
+    background-color: #ffcd82 ;
+}
 /* Carregar as fontes */
 @font-face{
     font-family: "determination";
@@ -73,6 +75,7 @@ nav ul{
 nav ul li{
     margin-left: 22px;
     margin-right: 22px;
+
 }
 nav ul li a{
     font-size: 12pt;/*Pontos (unidades de medida igual ao word)*/
@@ -80,6 +83,7 @@ nav ul li a{
     text-decoration: none;
     color: white;
     transition: ease 1s /*efeito de transição de 1 segundo*/
+
 
 }
 
@@ -97,6 +101,8 @@ nav ul li a:hover{
     color: white;
     text-align: left;
     padding-left: 600px;
+    padding-top: 70px;
+    padding-bottom:10px;
 }
 #slogan h2{
     font-family: "romance_delighter";
@@ -105,11 +111,85 @@ nav ul li a:hover{
     /* text-transform: uppercase; Colocar em letras maiusculas */
     text-align: left;
     padding-left: 600px;
+    padding-bottom:30px;
 }
 
 main{
-    background-color: #eea230;
+    background-color: #ffcd82;
+}
+main h3{
+    font-family: "romance_delighter";
+    font-size: 50pt;
+    text-align: center;
+    padding-top: 230px;
+    padding-bottom:20px;
+
+}
+
+#cardapio-home{
+    display:flex;
+    justify-content: center;
+}
+#cardapio-home div{
+    width: 500px;
+    height: 500px;
+    margin: 20px;
+    text-align: center;
+    font-family: "calvous_demo";
+    font-size:30pt;
+    font-weight: bold;
+    color: #744500;
+    opacity: 0.8;
+    transition: ease 1s;
+
+}
+
+#cardapio-home div:hover{
+    opacity: 1;
+    cursor: pointer;
+    transform: scale(1.1);
+
+}
+#cardapio-home div img{
+    width:100%;
+    height: 400px;
 }
 footer{
     background-color: #744500;
+ }
+#rodape{
+    display:flex;
+    justify-content: center;
+
+}
+
+#rodape div{
+    width: 400px;
+    height: 0px;
+    margin: 30px;
+}
+
+#rodape div img{
+    width: 30px;
+    height: 30px;
+}
+
+#rodape h3{
+    font-family: "determination";
+    font-size: 20pt;
+    margin:10px;
+    padding-top: 50px;
+    padding-bottom:20px;
+} 
+
+#mapa iframe{
+    padding-top: 450px;
+    width: 100%;
+    height: 400px;
+}
+
+#rodape{
+    font-family: "arial";
+    font-size:12pt;
+    line-height: 20px;
 }
