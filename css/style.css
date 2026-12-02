@@ -66,6 +66,8 @@ header img{
     text
 }
 
+
+
 nav ul{
     list-style: none;
     /* Deixar o conteúdo flexiviel */
@@ -167,6 +169,7 @@ footer{
     width: 400px;
     height: 0px;
     margin: 30px;
+    line-height: 25px;
 }
 
 #rodape div img{
@@ -177,12 +180,14 @@ footer{
 #rodape h3{
     font-family: "determination";
     font-size: 20pt;
-    margin:10px;
+    margin:20px;
     padding-top: 50px;
     padding-bottom:20px;
+    line-height: 35px;
 } 
 
 #mapa iframe{
+    margin-top: 200px;
     padding-top: 450px;
     width: 100%;
     height: 400px;
@@ -192,4 +197,118 @@ footer{
     font-family: "arial";
     font-size:12pt;
     line-height: 20px;
+}
+
+
+
+/* ------------------------------------ Formatação para a pagina sobre */
+
+#sobre{
+    background-image: url("../img/coffeebg.jpg");    
+    background-size: 100%;
+    background-repeat: no-repeat; /*Não repetir a imagem de fundo*/
+    height:70vh;/* altura do header*/
+    background-position: 0px 0px;
+}
+
+#moon img{
+
+    width: 50px;
+}
+
+#historia{
+    background-color: #ffcd82;
+    display: flex; /*Coloca as imagens uma do lado da outra*/
+    padding-top: 50px;
+    padding-bottom: 50px;
+    justify-content: center;
+
+}
+
+#historia div{
+    width: 300px;
+    margin-left: 10px;
+}
+
+#historia div img{
+    width: 100%;
+    margin-right: 10px;
+}
+
+#historia div h4{
+    font-family: "romance_delighter";
+    font-size: 20pt
+}
+
+#historia div h2{
+    font-family: "arial";
+    font-size: 20pt;
+}
+
+#historia div h6{
+    font-family: "arial";
+    font-size: 10pt;
+    line-height: 25px;
+}
+
+body{
+    background-image: url("../img/cafeteria4.jpg");
+    background-attachment: fixed;/*Fixar(travar) a imagem ao fundo*/
+    background-size: 100%;
+    background-repeat: "no-repeat";
+}
+
+#nossa{
+    width: 400px;
+    padding: 30px;
+    border: 4px solid white;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    text-align: center;
+    color: white;
+
+}
+
+#nossa h6{
+    font-family: "arial";
+    font-size:12pt;
+    line-height: 25px;
+
+}
+#mvv{
+    display: flex;
+    justify-content: center;
+}
+
+#mvv div{
+    width: 300px;
+    height: 300px;
+    background-color: rgb(255, 255, 255);
+    padding: 30px;
+    margin: 50px;
+    /*aplicar efeito de sombra na div. O comando é
+    hox-shadow e os valores são:width: 
+    1 - Posição x da sombra;
+    2 - Posição y da sombra;
+    3 - Efeito de esfumação da sombra;
+    4 - cor da sombra; 
+    */
+    box-shadow: 0px 0px 5px white;
+    font-family: "arial";
+    font-weight: bold;
+}
+#mvv div:nth-child(even){
+    background-color: #ffcd82;
+}
+
+#rodape-main{
+    background-color: white;
+    height: 200px;
+    position: absolute;
+    width: 100%;
+    top:2050px;
+    left:0;
+    z-index: -1;
 }
