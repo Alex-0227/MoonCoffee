@@ -312,3 +312,11 @@ body{
     left:0;
     z-index: -1;
 }
+
+/*--------------------------------------------Formatação para cardapio*/
+#cardapio{
+    height: 20vh;
+    background-color: #ffcd82;
+    background-image: url();
+    background
+}
