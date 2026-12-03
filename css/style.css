@@ -318,5 +318,223 @@ body{
     height: 20vh;
     background-color: #ffcd82;
     background-image: url();
-    background
 }
+
+#main-cardapio{
+    background-color: #ffcd82;
+    margin-bottom: 400px;
+    padding: 50px;
+    text-align: center;
+
+}
+
+#main-cardapio h2{
+    font-family: "calvous_demo";
+    font-size: 40pt;;
+    text-align: center;
+}
+
+#cafes{
+    background-color: #ffcd82;
+    padding: 50px;
+    margin: 400px;
+}
+
+#cafes h2{
+    font-family: "romance_delighter";
+    font-size: 40pt;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#cafes #linha{
+    display: flex;
+    width: 50vw;
+    /*Alinhar a caixa da linha ao centro*/
+    margin-left: auto;
+    margin-right: auto;
+    /*Quebrar linha*/
+    flex-wrap: wrap;
+}
+
+#cafes #linha div{
+    width: 30%;
+    background-color: rgb(255, 237, 204);
+    box-shadow: 0px 0px 5px silver;
+    margin: 10px;
+    padding-bottom: 10px;
+}
+
+#cafes #linha div img{
+    width: 100%;
+    height:auto;
+}
+
+#cafes #linha div h3{
+    font-family: "calvous_demo";
+    font-size: 25pt;
+    font-weight: normal; /*Tirando o negrito*/
+
+}
+
+#cafes #linha div h4{
+    font-family: "determination";
+    font-size: 25pt;
+    text-align: center;
+}
+
+/*Lanches*/
+
+#lanches{
+    background-color:#ffcd82;
+    padding: 50px;
+    margin-bottom: 400px;
+}
+
+#lanches #linha{
+    display: flex;
+    flex-wrap: wrap;
+    width: 50vw;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+#lanches #linha div{
+    width: 30%;
+    margin: 10px;
+    padding-bottom: 20px;
+    box-shadow: 0px 0px 5px silver;
+    background-color: rgb(255, 237, 204);
+}
+
+#lanches #linha div img{
+    width: 100%;
+    height:auto;
+}
+#lanches h2{
+    font-family: "calvous_demo";
+    font-size: 25pt;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#lanches #linha div h3{
+    font-family: "calvous_demo";
+    font-size: 25pt;
+    font-weight: normal; /*Tirando o negrito*/
+
+}
+
+#lanches #linha div h4{
+    font-family: "determination";
+    font-size: 25pt;
+    text-align: center;
+}
+
+/*doce*/
+
+#doces{
+    background-color: #ffcd82;
+    padding: 50px;
+    margin: 400px;
+    
+}
+
+#doces h2{
+    font-family: "romance_delighter";
+    font-size: 40pt;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#doces #linha{
+    display: flex;
+    width: 50vw;
+    /*Alinhar a caixa da linha ao centro*/
+    margin-left: auto;
+    margin-right: auto;
+    /*Quebrar linha*/
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+#doces #linha div{
+    width: 30%;
+    background-color: rgb(255, 237, 204);
+    box-shadow: 0px 0px 5px silver;
+    margin: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+#doces #linha div img{
+    width: 100%;
+    height:auto;
+}
+
+#doces #linha div h3{
+    font-family: "calvous_demo";
+    font-size: 25pt;
+    font-weight: normal; /*Tirando o negrito*/
+    text-align: center;
+
+}
+
+#doces #linha div h4{
+    font-family: "determination";
+    font-size: 25pt;
+    text-align: center;
+}
+
+
+/* Bebidas */
+
+#bebidas{
+    background-color:#ffcd82;
+    padding: 50px;
+    margin-bottom: 400px;
+}
+
+#bebidas #linha{
+    display: flex;
+    flex-wrap: wrap;
+    width: 50vw;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+#bebidas #linha div{
+    width: 30%;
+    margin: 10px;
+    padding-bottom: 20px;
+    box-shadow: 0px 0px 5px silver;
+    background-color: rgb(255, 237, 204);
+}
+
+#bebidas #linha div img{
+    width: 100%;
+    height:auto;
+}
+#bebidas h2{
+    font-family: "calvous_demo";
+    font-size: 25pt;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#bebidas #linha div h3{
+    font-family: "calvous_demo";
+    font-size: 25pt;
+    font-weight: normal; /*Tirando o negrito*/
+
+}
+
+#bebidas #linha div h4{
+    font-family: "determination";
+    font-size: 25pt;
+    text-align: center;
+}
+
+
