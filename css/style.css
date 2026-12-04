@@ -322,8 +322,9 @@ body{
 
 #main-cardapio{
     background-color: #ffcd82;
-    margin-bottom: 400px;
-    padding: 50px;
+    margin-bottom: 0px;
+    margin: 200;
+    padding: 0px;
     text-align: center;
 
 }
@@ -336,8 +337,8 @@ body{
 
 #cafes{
     background-color: #ffcd82;
-    padding: 50px;
-    margin: 400px;
+    padding: 60px;
+    margin: 250px;
 }
 
 #cafes h2{
@@ -387,8 +388,9 @@ body{
 
 #lanches{
     background-color:#ffcd82;
-    padding: 50px;
-    margin-bottom: 400px;
+    padding: 60px;
+    margin-bottom: 100px;
+    margin: 250px;
 }
 
 #lanches #linha{
@@ -437,7 +439,7 @@ body{
 #doces{
     background-color: #ffcd82;
     padding: 50px;
-    margin: 400px;
+    margin: 250px;
     
 }
 
@@ -494,6 +496,7 @@ body{
     background-color:#ffcd82;
     padding: 50px;
     margin-bottom: 400px;
+    margin: 250px;
 }
 
 #bebidas #linha{
@@ -537,4 +540,97 @@ body{
     text-align: center;
 }
 
+/* --------------------- eventos */
 
+
+
+#he {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+}
+
+#he #vde {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 200%;
+    height: 200%;
+
+    object-fit: cover;
+
+    z-index: 0;
+
+    animation: movimento 20s linear infinite;
+}
+
+#he div {
+    position: relative;
+    z-index: 1;
+
+    padding-right: 200px;
+}
+
+
+
+h1 {
+    display: none;
+}
+
+#eventos {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+
+    /* Cria um contexto de camadas */
+    isolation: isolate;
+}
+
+/* Vídeo atrás de tudo */
+#eventos #vde {
+    position: absolute;
+    top: 200;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    z-index: -1;
+
+    animation: movimento 20s ease-in-out infinite alternate;
+}
+
+/* Todos os objetos na frente */
+#eventos #conteudo {
+    position: relative;
+    z-index: 1;
+}
+
+
+#conteudo{
+    margin-top: 170px;
+}
+#conteudo p{
+    font-family: "calvous_demo";
+    font-size: 55pt;
+    color: white;
+    text-align: left;
+    padding-left: 100px;
+    padding-top: 70px;
+    padding-bottom:10px;
+}
+#conteudo h2{
+    font-family: "romance_delighter";
+    font-size: 45pt;
+    color: rgba(255, 255, 255);
+    /* text-transform: uppercase; Colocar em letras maiusculas */
+    text-align: left;
+    padding-left: 100px;
+    padding-bottom:30px;
+}
